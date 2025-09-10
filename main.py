@@ -1,6 +1,6 @@
 # main file
 from lessons import flashing_heart, step_counter, secret_message
-
+import time
 def greeting():
     print("Hello there  👋, I am BitBuddy, your coding sidekick!")
     print("Ready to light up your micro:bit with some magic? ✨")
@@ -11,7 +11,7 @@ def menu():
     print("1. Flashing Heart 💖")
     print("2. Step counter 👟")
     print("3. Secret Message 🔒")
-    choice = input("Enter 1, 2 or 3: ")
+    choice = int(input("\nEnter 1, 2 or 3: "))
     return choice
 
 def run():
@@ -19,10 +19,13 @@ def run():
     choice = menu()
 
     if choice == 1:
+        time.sleep(1)
         flashing_heart.run()
     elif choice == 2:
+        time.sleep(1)
         step_counter.run()
     elif choice == 3:
+        time.sleep(1)
         secret_message.run()
     else:
         print("Try again!")
